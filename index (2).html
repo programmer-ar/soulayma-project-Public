@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Énergies Renouvelables | L'Avenir Durable</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+    <div id="cursor-trail-container"></div>
+
+    <!-- Particles Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header -->
+    <header id="navbar">
+        <div class="logo">EcoFuture</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#definition">Définition</a></li>
+                <li><a href="#examples">Énergies</a></li>
+                <li><a href="#comparison">Comparaison</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="bg-layer bg-1"></div>
+        <div class="bg-layer bg-2"></div>
+        <div class="bg-layer bg-3"></div>
+        <div class="overlay"></div>
+        
+        <div class="hero-content reveal">
+            <h1 class="hero-title">L'Avenir <span>Durable</span></h1>
+            <p class="hero-subtitle">Puisons dans la force de la nature pour préserver notre planète et garantir l'énergie de demain.</p>
+            <a href="#examples" class="btn-cta magnetic">Découvrir les solutions</a>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Défiler</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section id="stats">
+        <div class="stats-grid">
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="30">0</span>
+                <span class="stat-label">% d'électricité mondiale renouvelable</span>
+            </div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="8">0</span>
+                <span class="stat-label">Sources d'énergie propre</span>
+            </div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="3500">0</span>
+                <span class="stat-label">GW de capacité installée</span>
+            </div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-target="12">0</span>
+                <span class="stat-label">Millions d'emplois créés</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Definition Section -->
+    <section id="definition">
+        <div class="definition-card reveal">
+            <h2>Qu'est-ce qu'une Énergie Renouvelable ?</h2>
+            <p>
+                Les énergies renouvelables proviennent de sources naturelles inépuisables à l'échelle humaine, telles que le soleil, le vent, l'eau, la chaleur de la terre ou la biomasse. Contrairement aux énergies fossiles (charbon, pétrole, gaz), elles produisent très peu de gaz à effet de serre et de polluants. Elles constituent la clé de voûte de la transition énergétique nécessaire pour lutter contre le réchauffement climatique et garantir un approvisionnement en énergie sûr et pérenne.
+            </p>
+        </div>
+    </section>
+
+    <div class="glow-divider"></div>
+
+    <!-- Examples Section -->
+    <section id="examples">
+        <div class="section-header reveal">
+            <h2>Les Sources d'Énergie</h2>
+            <p>Explorez les technologies qui transforment notre environnement en énergie propre et durable.</p>
+        </div>
+
+        <div class="grid-container">
+
+            <!-- Solar (featured) -->
+            <article class="card featured reveal" style="--fill-width: 85%">
+                <div class="card-image-wrapper">
+                    <span class="card-tag">Populaire</span>
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1974&auto=format&fit=crop" alt="Solar Panels">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">☀️</span> Énergie Solaire</h3>
+                    <p class="card-text">
+                        Captée via des panneaux photovoltaïques ou des centrales thermiques, l'énergie solaire transforme directement le rayonnement du soleil en électricité ou en chaleur. C'est une source abondante, silencieuse et particulièrement adaptée aux zones ensoleillées comme l'Afrique du Nord et le Moyen-Orient. Les récentes avancées en efficacité des cellules solaires en font l'énergie à la croissance la plus rapide au monde.
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Croissance</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">85%</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Wind -->
+            <article class="card reveal" style="--fill-width: 75%">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=2073&auto=format&fit=crop" alt="Wind Turbines">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">💨</span> Énergie Éolienne</h3>
+                    <p class="card-text">
+                        Utilisant la force du vent pour faire tourner des pales, l'énergie éolienne est une des plus matures. Les éoliennes peuvent être installées à terre (onshore) ou en mer (offshore) où les vents sont plus constants et plus puissants.
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Efficacité</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">75%</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hydro -->
+            <article class="card reveal" style="--fill-width: 90%">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1496442226666-8d4a0e62e6e9?q=80&w=2070&auto=format&fit=crop" alt="Hydro Dam">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">💧</span> Hydroélectricité</h3>
+                    <p class="card-text">
+                        Issue de la force de l'eau en mouvement (rivières, barrages, marées), l'hydroélectricité est la source d'électricité renouvelable la plus importante à l'échelle mondiale. Elle offre une stabilité et une flexibilité de production incomparables.
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Fiabilité</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">90%</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Geothermal -->
+            <article class="card reveal" style="--fill-width: 65%">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1596667468699-cde4e2b934e9?q=80&w=2070&auto=format&fit=crop" alt="Geothermal Plant">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">🌋</span> Géothermie</h3>
+                    <p class="card-text">
+                        Cette technologie exploite la chaleur naturelle du sous-sol. Qu'il s'agisse de chauffage direct ou de la production d'électricité via la vapeur, la géothermie fournit une énergie constante, indépendante des conditions météorologiques.
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Constance</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">65%</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Biomass -->
+            <article class="card reveal" style="--fill-width: 55%">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1448932252197-d19750584e41?q=80&w=2069&auto=format&fit=crop" alt="Biomass Forest">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">🌱</span> Biomasse</h3>
+                    <p class="card-text">
+                        La biomasse utilise la matière organique (bois, déchets agricoles, résidus forestiers) pour produire de la chaleur, de l'électricité ou du biocarburant. Elle permet de valoriser les déchets tout en réduisant notre dépendance aux énergies fossiles.
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Polyvalence</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">55%</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Tidal / Marine -->
+            <article class="card reveal" style="--fill-width: 45%">
+                <div class="card-image-wrapper">
+                    <span class="card-tag">Émergent</span>
+                    <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?q=80&w=2126&auto=format&fit=crop" alt="Ocean Tidal Energy">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">🌊</span> Énergie Marémotrice</h3>
+                    <p class="card-text">
+                        Exploitant les marées et les courants marins, cette énergie est l'une des plus prévisibles. Des turbines sous-marines ou des barrages marémoteurs convertissent le mouvement de l'eau en électricité avec une grande régularité.
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Prévisibilité</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">45%</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Hydrogen -->
+            <article class="card reveal" style="--fill-width: 40%">
+                <div class="card-image-wrapper">
+                    <span class="card-tag">Futur</span>
+                    <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=1974&auto=format&fit=crop" alt="Green Hydrogen">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">⚗️</span> Hydrogène Vert</h3>
+                    <p class="card-text">
+                        Produit par électrolyse de l'eau grâce à de l'électricité renouvelable, l'hydrogène vert ne rejette que de l'eau lors de sa combustion. Il représente une solution prometteuse pour le stockage d'énergie et les transports lourds (camions, avions, navires).
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Potentiel</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">40%</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Wave Energy -->
+            <article class="card reveal" style="--fill-width: 35%">
+                <div class="card-image-wrapper">
+                    <span class="card-tag">Recherche</span>
+                    <img src="https://images.unsplash.com/photo-1505459668311-8dfac7952bf0?q=80&w=2067&auto=format&fit=crop" alt="Wave Energy">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title"><span class="card-icon">〰️</span> Énergie des Vagues</h3>
+                    <p class="card-text">
+                        Encore en phase de développement, les convertisseurs d'énergie des vagues captent l'énergie cinétique et potentielle des vagues océaniques. Les côtes offrent un potentiel technique estimé à plus de 2 000 TWh par an en Europe seule.
+                    </p>
+                    <div class="card-stat">
+                        <span class="card-stat-label">Développement</span>
+                        <div class="card-stat-bar"><div class="card-stat-fill"></div></div>
+                        <span class="card-stat-value">35%</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <div class="glow-divider"></div>
+
+    <!-- Comparison Table Section -->
+    <section id="comparison">
+        <div class="section-header reveal">
+            <h2>Tableau Comparatif</h2>
+            <p>Analysez les caractéristiques clés de chaque source d'énergie pour mieux comprendre leurs avantages.</p>
+        </div>
+
+        <div class="comparison-table-wrapper reveal">
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Énergie</th>
+                        <th>Production 24/7</th>
+                        <th>Faible CO₂</th>
+                        <th>Coût faible</th>
+                        <th>Stockable</th>
+                        <th>Maturité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="energy-name">☀️ Solaire</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="partial">~</span></td>
+                        <td><span class="check">Élevée</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="energy-name">💨 Éolien</span></td>
+                        <td><span class="partial">~</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="check">Élevée</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="energy-name">💧 Hydroélectrique</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="partial">~</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">Très élevée</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="energy-name">🌋 Géothermie</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="partial">~</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="check">Moyenne</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="energy-name">🌱 Biomasse</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="partial">~</span></td>
+                        <td><span class="partial">~</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">Élevée</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="energy-name">🌊 Marémotrice</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="partial">Faible</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="energy-name">⚗️ Hydrogène Vert</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="partial">Émergente</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="energy-name">〰️ Énergie des Vagues</span></td>
+                        <td><span class="partial">~</span></td>
+                        <td><span class="check">✓</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="cross">✗</span></td>
+                        <td><span class="partial">Recherche</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#">Mentions Légales</a>
+            <a href="#">Politique de Confidentialité</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <!-- CREDITS SECTION -->
+        <div class="credits-wrapper">
+            <div class="credits-row">
+                <div class="credit-item">
+                    <span class="credit-label">Travaillé par :</span>
+                    <span class="credit-name">Soulayma Dhahbi & Sirine & Mayar & Rayen & Abderrahmed & Iyed </span>
+                </div>
+                <span class="credit-separator">|</span>
+                <div class="credit-item">
+                    <span class="credit-label">Développé par :</span>
+                    <span class="credit-name">Med Aymen Troudi</span>
+                </div>
+            </div>
+        </div>
+        <!-- END CREDITS -->
+
+        <p class="copyright">&copy; 2025 Énergies Renouvelables — Conçu pour un avenir durable.</p>
+    </footer>
+
+    <!-- Link to External JS -->
+    <script src="script.js"></script>
+</body>
+</html>
